@@ -1,0 +1,7 @@
+{
+  "name": "FrugalMind Generator",
+  "id": "frugalmind-generator-001",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"]
+}
